@@ -1,0 +1,17 @@
+# Public repo: no images, PDFs or media. Link to the source video instead.
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.webp
+*.heic
+*.pdf
+*.mp4
+*.mov
+*.mp3
+*.m4a
+*.wav
+export/
+.obsidian/
+.env
+*cookies*
