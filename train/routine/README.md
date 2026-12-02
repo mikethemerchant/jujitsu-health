@@ -100,7 +100,7 @@ OFF-RAMPS    W BACK TAKEN · X BOTTOM MOUNT · Y BOTTOM SIDE · Z TURTLE
 | **Knees spread wide** to base out against the sweep *(10-14)* | **Guillotine**, since your arm is already over their shoulder | ✅ / S1.1 |
 | They straighten the arm out | **Armbar** | ✅ / S1.1 |
 | They rip the arm out, head still in | **Triangle** | ✅ |
-| **They stand all the way up** | **SLX** ↓ | **S2 PASS** |
+| **They stand all the way up** | **X guard** ↓ | **S3 SIDE** |
 
 **Scissor sweep (they're crushed in, posture broken — the default):**
 1. **Collar grip** deep, **sleeve grip** on the other arm. Posture already broken — that's the entry, not an extra step.
@@ -129,13 +129,15 @@ OFF-RAMPS    W BACK TAKEN · X BOTTOM MOUNT · Y BOTTOM SIDE · Z TURTLE
 4. Drive your hip into their chest, turn over your post.
 5. Come up on top — you land straight in mount. → **S4 MOUNT**
 
-**SLX (they stood up):**
-1. **Feet on their hips** the instant they rise.
-2. Slide under, **between their legs**.
-3. Legs up into the **X** on their near leg.
-4. **Knee on their hip** — that's your steering.
-5. Read: sweep = *lift one way, twist the other* · they base = *grab both ankles, push back, technical stand-up* · leg is there = *straight ankle lock*.
-6. Come up on top — their legs are still live. → **S2 PASS**
+**X guard (they stood up — 12-02, landed live the same day):**
+1. **Open the guard and slide in on one leg** the instant they rise.
+2. **Arm around that leg, grab the knee.** Your knee comes in across, between their legs.
+3. **Other foot hooks behind their far knee.**
+4. **Push that leg out.** Their base goes: they fall, or they drop to their hands and you push them back as they stand.
+5. **Keep the leg, throw it over, pass at once.** Don't stand between their legs (11-30: that's where the leg lock came from). → **S3 SIDE**
+6. *They base and stay up:* grab both ankles, push back, technical stand-up. → **S2 PASS**
+
+*The single-leg X version, with the ankle lock branch, is in the [game plan](../game-plan/opener-slx-sweep.md).*
 
 > ⚠️ **Leg-lock rule**: slow, controlled, **no cranking** — and tap early when you're on the receiving end. The danger is to your partner's knee and ankle, not to you. Never reach for the leg before the X is set.
 

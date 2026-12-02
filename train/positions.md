@@ -90,7 +90,7 @@
 - **They post a hand to stop it:** kimura that arm → **tap**
 
 ### They stand up (S1)
-- **Do:** SLX. Feet on their hips, slide under, X on the near leg, lift one way and twist the other → **[Their guard](#their-guard-s2)**
+- **Do:** X guard. Open, slide in on one leg, arm around it, knee in across. Other foot hooks behind their far knee and pushes it out. They go down; keep the leg, throw it over → **[Top side](#top-side-s3)** *(12-02, landed live)*
 - **They base and stay up:** grab both ankles, push back, technical stand-up → **[Their guard](#their-guard-s2)**
 
 ### They're stacking you
