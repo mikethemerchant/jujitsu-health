@@ -40,4 +40,6 @@ DATE | PARTNER | TECHNIQUE | WORKED | FIX | FEEL(1-10)
 
 ## Session log by month
 
-*Monthly logs are being edited for public release and will appear here.*
+- [2026-12](2026-12.md)
+
+*Earlier monthly logs are being edited for public release and will appear here.*

@@ -385,6 +385,8 @@ OFF-RAMPS    W BACK TAKEN · X BOTTOM MOUNT · Y BOTTOM SIDE · Z TURTLE
 3. **Post and shrimp.**
 4. Bring the legs around and **lock** → **S0 GUARD**
 
+*Leg stuck, balled up under him (11-30)?* **Push his shoulders down, shimmy back → post → shrimp → then the leg comes out and over.** Space first.
+
 *Knee shield in and their sleeve is there? Sweep ("Giggler", 10-19):*
 1. **Punch their sleeve across your waist.** That removes their post. **This grip is the sweep.**
 2. **Kick out, slide under, shrimp: one motion.** Timed to when they move, not from a standstill.
@@ -398,10 +400,11 @@ OFF-RAMPS    W BACK TAKEN · X BOTTOM MOUNT · Y BOTTOM SIDE · Z TURTLE
 
 📸 **[Step by step with video frames → routine/y-side.md](y-side.md)**
 
-1. **Two frames, immediately** — forearm on their hip, forearm on their neck/shoulder. *One frame is not enough.*
+1. **Neck frame first.** Elbow stays down on your ribs. **Roll the wrist around their neck** and grab the far shoulder bone. Forearm across the throat: if they drive in, they choke themselves. *(Coach, 12-02. Reaching with the elbow up is how the arm gets taken: Americana, head-and-arm choke.)*
 2. **Chin down. One slow exhale.**
-3. **Small bridge, shrimp hard away.**
-4. **Knee into the gap.** → **S0 GUARD**
+3. **Small bump, shrimp, hip frame all the way across.** Hand on their far hip, forearm across their hips, like the mount elbow escape. *One frame is not enough.*
+4. **Push off both frames, hip out. Knee in across them and the other leg over their back** (sandwich). Three frames now: neck, hips, knee shield with the heel hooked on their side. Let them come back in; you're covered.
+5. **When you choose:** push them down, shimmy back, post the knee-shield foot, shrimp the other way, bring the bottom leg out and around, lock. Head control, trap the arm. → **S0 GUARD**
 
 **THEY GO FOR MOUNT — steal the leg** *(drilled 9/2. Their entry: drag your near elbow up over your head, switch their hips, drag your legs down, step over.)*
 1. The instant their **hips switch** and the near leg starts over — **turn onto your side.** Small.
@@ -476,6 +479,12 @@ OFF-RAMPS    W BACK TAKEN · X BOTTOM MOUNT · Y BOTTOM SIDE · Z TURTLE
 | 2026-10-30 | Partner A | **Y** (north-south) | Spun around me into north-south, **Canton choke** | Hands inside, protect the neck, then turn. Ask Partner A for slow reps of the choke and the escape |
 | 2026-10-30 | Several | *(standing)* | Takedowns don't land. Single leg is the only one I try; collar drag ends with me on bottom | **Ask Coach:** own one takedown (body lock?) or pull guard on purpose for January |
 | 2026-11-06 | Partner C (6–7x), Partner F (coached) | **Standing** (single/double shot) | Shot with my head straight into their chest → guillotine, every time | **Head up and to the outside.** Snap the head down, shoot as it comes up. One knee, eyes on the chest/hips. Card line changed: 6–7 in one night clears the 3x rule |
+| 2026-11-30 | Drilling (toreando vs sandwich) | **X.5** (sandwich → closed guard) | Knee shield and foot on the back were in; he stuffed it and I tried to pull the leg out while balled up under him. **3rd time at this spot** (10-16, 10-23) | **Push the shoulders, shimmy back → post → shrimp → leg.** Line added to X.5. 10 reps a side, partner stuffs it |
+| 2026-11-30 | Partner A | **S1** (after the hook sweep) | I swept him from punch block 4, then he caught a leg lock (heel hook?). Jumped over his other foot; he tightened anyway | *Guess:* stayed standing between his legs. Sweep → technical stand-up → out, or pass at once. Ask Partner A what it was and the way out. Tap early |
+| 2026-11-30 | Partner F | **S2** (in his guard) | Triangle. *"That happens a lot"* | Both arms in or both arms out. Posture before pressure. Ask Partner F where my arm is when it goes on |
+| 2026-12-02 | Several (recurring) | **Y.1** (neck frame) | The moment my hand leaves their head or the underhook to frame the neck, they take the arm: Americana or head-and-arm choke (see 10-23) | Coach's fix: **elbow down, roll the wrist around the neck, grab the far shoulder.** The arm is never out where they can pin it. Y steps and the card rewritten |
+| 2026-12-02 | Partner A | *(confirm)* | Caught me in a kimura of some kind. He had to work for it | Ask Partner A what it was and from where. Card answer: hands out over your head, then elbow back to the ribs |
+| 2026-12-02 | Partner B (today); Partner E, Partner C, Partner G (recurring) | **X.5** (dogfight) | On top with his chest up over my head. I get half guard, then all the weight is on me: can't shimmy to my side, can't come up, trap-and-roll does nothing. **Same spot as 10-23 and 10-30** | *Guess:* flat on my back with no underhook, and still chasing the dogfight. Flat and heavy = **the backup line: neck frame (today's wrist roll), knee shield, sandwich, shimmy back → S0.** Friday: start in half guard under a big man, 5 reps |
 | | | | | |
 
 **How to read it:** the same step failing to the same counter **3 times** changes the card ([positions.md — After every session](../positions.md#after-every-session)). Three entries at the same station = that's Friday's positional round.

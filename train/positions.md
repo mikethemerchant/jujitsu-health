@@ -51,7 +51,7 @@
 - **They wrap your arm across your neck:** comb your hair. Get a hand under it and take it over your head, slowly. Then go back to the leg.
 
 ### Bottom side (Y)
-- **Do:** Two frames (hip and neck), chin down, small bridge, shrimp, knee in → **[Closed guard](#closed-guard-s0)**
+- **Do:** Neck frame first: elbow down, roll the wrist around their neck, grab the far shoulder. Bump, shrimp, hip frame all the way across. Knee in, other leg over their back, shimmy back, lock → **[Closed guard](#closed-guard-s0)** *(Coach, 12-02)*
 - **They switch hips to step over to mount:** turn on your side, then push the near leg down between yours → **[Bottom half guard](#bottom-half-guard-x5)**
 
 ### Knee on belly

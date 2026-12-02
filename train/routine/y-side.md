@@ -1,6 +1,6 @@
 # Y — BOTTOM SIDE · Step by Step
 
-> **Card:** `two frames · chin down · exhale → small bridge, shrimp → knee in → S0`, plus: steal the leg (mount step-over, knee on belly), the underhook for heavy men, and turn INTO the crossface.
+> **Card:** `neck frame first (elbow down, roll the wrist) · chin down · exhale → bump, shrimp, hip frame across → knee in, leg over the back → shimmy back, lock → S0`, plus: steal the leg (mount step-over, knee on belly), the underhook for heavy men, and turn INTO the crossface.
 > Back to [routine.md → Y](README.md#y--bottom-side) · Other rooms: [W BACK](w-back-taken.md) · [X MOUNT](x-mount.md) · [Z TURTLE](z-turtle.md) · All roads → [S0 GUARD](s0-guard.md)
 
 **Sources** (timestamps link to the moment):
@@ -66,7 +66,7 @@
 
 | THEY | YOU |
 |---|---|
-| Stay chest-to-chest, near you | **Frames → power shrimp → knee in** → Escape 1 |
+| Stay chest-to-chest, near you | **Neck frame (wrist roll) → power shrimp → hip frame → knee in, leg over the back** → [routine Y](README.md#y--bottom-side) |
 | **Run away from your legs** / switch base | **Underhook:** pillow, underhook high, scoot to 180°, sprawl, base backwards |
 | Crossface crushing | **Pillow defense:** hand on your head, elbow open, head on your arm |
 | Too heavy, not moving | Card: **escape the transition**, not the pin. Be framed and ready when they travel |
