@@ -136,6 +136,7 @@
 
 - **Choke from behind:** chin down, two hands on the arm → **[Back taken](#back-taken-w)**
 - **Kimura or Americana:** push your hands out over your head, then pull the elbow back to your ribs
+- **Armbar (before it's straight):** roll to your side, elbow in and down toward their hips, separate the legs, up to your knees, pull the arm out *(12-07)*
 - **Triangle:** both arms in or both out, never one of each
 - **D'Arce:** keep your elbow on your ribs when you turn, and get your head out past their hip
 - **Stacked and folding:** → **[They're stacking you](#theyre-stacking-you)**
