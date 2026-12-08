@@ -4,7 +4,7 @@
 > Back to [routine.md → Y](README.md#y--bottom-side) · Other rooms: [W BACK](w-back-taken.md) · [X MOUNT](x-mount.md) · [Z TURTLE](z-turtle.md) · All roads → [S0 GUARD](s0-guard.md)
 
 **Sources** (timestamps link to the moment):
-- 📖 **Escape 1, the elbow escape (Danaher):** already step-by-step with frames → side-control.md → Escape 1. Start there: frames, wedges, shrimp to guard.
+- 📖 **Escape 1, the elbow escape (Danaher):** step by step at the timestamps → [side-control.md → Escape 1](../../knowledge-base/techniques/side-control.md#escape-1-danahers-elbow-escape). Start there: frames, wedges, shrimp to guard.
 - 📹 [Underhook Escape — Lachlan Giles](https://www.youtube.com/watch?v=59NfnauqwIQ) (12:05). **Blue gi = Lachlan** (bottom), **white = Liv** (top).
 - 📹 [Never Get Stuck in Side Control (kesa gatame) — Henry Akins](https://www.youtube.com/watch?v=gB8n6-Ko3ro) (5:14). **Dark-haired, white gi with teal = Henry** (bottom), blond with green lapel = top.
 
@@ -14,7 +14,7 @@
 
 ## 1 · Frames → shrimp → guard (Danaher)
 
-➡️ **side-control.md → Escape 1**: 8 framed steps, already built. Also see the **power shrimp** on [X MOUNT §2](x-mount.md#2--elbow-knee--danaher-power-shrimp). It's the same body movement, and Akins' [shoulder-pin drill](x-mount.md#3--make-the-shrimp-work-under-pressure--akins) is how to make it work under weight.
+➡️ **[side-control.md → Escape 1](../../knowledge-base/techniques/side-control.md#escape-1-danahers-elbow-escape)**: 8 timestamped steps. Also see the **power shrimp** on [X MOUNT §2](x-mount.md#2--elbow-knee--danaher-power-shrimp). It's the same body movement, and Akins' [shoulder-pin drill](x-mount.md#3--make-the-shrimp-work-under-pressure--akins) is how to make it work under weight.
 
 ---
 

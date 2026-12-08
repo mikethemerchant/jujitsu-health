@@ -75,7 +75,7 @@ game-plan.md     ← THIS FILE. The library: every branch, every why, every alte
     ↓
 daily-drills.md  ← The reps that groove the movements.
     ↓
-knowledge-base/  ← Exact mechanics, position by position.
+../../knowledge-base/  ← Exact mechanics, position by position.
 ```
 
 Each layer answers a different question:
@@ -104,15 +104,15 @@ Every move below exists because a step or loop needs it. Nothing extra. This is 
 | **SLX sweep** | The Opener · **S1 UP** | The answer when they stand. Three prongs off one entry. | [routine.md](../routine/README.md) |
 | **Straight ankle lock** ⚠️ | The Opener · **S1 UP** | The leg branch off SLX. Slow, controlled, tap-early. | submissions.md |
 | **Guard pass (stack / knee slice)** | Step 2 · **S2 PASS** | Gets past the legs — lands you in side control | guard.md |
-| **Kimura (side control)** | Loop 3 · **S3 SIDE** | High-% finish **and** the tool that clears the arm for mount | side-control.md |
-| **Americana (side control)** | Loop 3 · **S3 SIDE** | Forces the turn (back) or flat (mount) | side-control.md |
-| **Side control → mount** | Loop 3 · **S3 SIDE** | The actual goal of Loop 3 — subs are door openers | side-control.md |
+| **Kimura (side control)** | Loop 3 · **S3 SIDE** | High-% finish **and** the tool that clears the arm for mount | [side-control.md](../../knowledge-base/techniques/side-control.md) |
+| **Americana (side control)** | Loop 3 · **S3 SIDE** | Forces the turn (back) or flat (mount) | [side-control.md](../../knowledge-base/techniques/side-control.md) |
+| **Side control → mount** | Loop 3 · **S3 SIDE** | The actual goal of Loop 3 — subs are door openers | [side-control.md](../../knowledge-base/techniques/side-control.md) |
 | **RNC** | Loop 4 · **S6 RNC** | **The destination.** Highest-% submission in jiu-jitsu. | back-control.md |
 | **Armbar (from back)** | Loop 4 · **S6 RNC** | Punishes the two-on-one RNC defense; reopens the neck | back-control.md |
 
 **Positional (advance the chain)** — body lock takedown · single leg ⭐ · guard pass (stack / knee slice / torreando) · mount maintenance · back control (seatbelt + hooks) · gift wrap back take → takedowns.md · guard.md · mount.md · back-control.md
 
-**Escapes (recover into the chain)** — Upa · elbow-knee · frame+shrimp · underhook+roll · chin tuck + two-on-one → escapes.md, run as [routine.md](../routine/README.md) off-ramps X/Y/Z
+**Escapes (recover into the chain)** — Upa · elbow-knee · frame+shrimp · underhook+roll · chin tuck + two-on-one → [escapes.md](../../knowledge-base/techniques/escapes.md), run as [routine.md](../routine/README.md) off-ramps X/Y/Z
 
 ---
 

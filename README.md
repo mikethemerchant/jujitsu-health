@@ -16,6 +16,7 @@ Up at 4:15, on the mat Monday, Wednesday and Friday at 5:30am, with a full-time 
 | **[mind/](mind/)** | The mental side | [mindset](mind/mindset.md) · [cold exposure](mind/cold-exposure.md) |
 | **[log/](log/)** | What actually happened, by month | [training log](log/README.md) |
 | [glossary](glossary.md) | Terms and station names | |
+| [knowledge-base/](knowledge-base/README.md) | The mechanics, position by position, linked to each teacher's video | [escapes](knowledge-base/techniques/escapes.md) · [side control](knowledge-base/techniques/side-control.md) |
 | [tools/](tools/) | `bjj_video.py`: pull a video's transcript and find the moment to link to | |
 
 **Three layers on the mat, never mixed:**

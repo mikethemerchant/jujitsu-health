@@ -54,7 +54,7 @@
 
 **Principles active**: P5 Creation, P12 Reconnaissance (read their reaction before committing), P22 Pivot (switch between sub and transition based on their answer)
 
-> Mat-side steps: [routine.md — S3 SIDE](../routine/README.md) · full breakdown: side-control.md
+> Mat-side steps: [routine.md — S3 SIDE](../routine/README.md) · full breakdown: [side-control.md](../../knowledge-base/techniques/side-control.md)
 
 **Videos**:
 - [Side Control to High Mount — Lachlan Giles](https://www.youtube.com/watch?v=CRs7X3Ui6lg)

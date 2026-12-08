@@ -222,7 +222,7 @@ OFF-RAMPS    W BACK TAKEN · X BOTTOM MOUNT · Y BOTTOM SIDE · Z TURTLE
 
 > **Why the attacks come first:** you're not choosing between submitting and mounting. The kimura threat *is* the mount entry — they clear their own arm to defend it. Position and submission are the same move here. ([Loop 3](../game-plan/3-establish-control.md#loop-3-side-control-pressure--mount))
 
-📹 [How To Maintain Dominant Side Control — Evolve](https://evolve-mma.com/blog/how-to-maintain-dominant-side-control-in-bjj/) · 📹 [Kimura from Side Control — Danaher](https://www.youtube.com/watch?v=p-6lmaseoGI) · 📹 [Side Control to Mount — Sneaky Knee](https://www.youtube.com/watch?v=mv9RWzQiDVw) · 📹 [Mount Transition via Armlock Threat — Chewjitsu](https://www.youtube.com/watch?v=kL-G30nq3SU) · 📖 side-control.md
+📹 [How To Maintain Dominant Side Control — Evolve](https://evolve-mma.com/blog/how-to-maintain-dominant-side-control-in-bjj/) · 📹 [Kimura from Side Control — Danaher](https://www.youtube.com/watch?v=p-6lmaseoGI) · 📹 [Side Control to Mount — Sneaky Knee](https://www.youtube.com/watch?v=mv9RWzQiDVw) · 📹 [Mount Transition via Armlock Threat — Chewjitsu](https://www.youtube.com/watch?v=kL-G30nq3SU) · 📖 [side-control.md](../../knowledge-base/techniques/side-control.md#top)
 
 ---
 
