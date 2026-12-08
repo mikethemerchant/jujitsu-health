@@ -5,7 +5,7 @@
 
 **Sources** (timestamps link to the moment):
 - 📹 [Recovering from the Turtle — Lachlan Giles](https://www.youtube.com/watch?v=61unSJ7vu4I) (6:53). **Black rash guard + blue shorts = Lachlan** (bottom), **green camo = Michael** (top). Class footage.
-- 📄 [Turtle Escape Cheat Code — Grapplearts](https://www.grapplearts.com/the-cheat-code-for-bjj-turtle-escapes/) (article, no frames) · 📖 turtle.md
+- 📄 [Turtle Escape Cheat Code — Grapplearts](https://www.grapplearts.com/the-cheat-code-for-bjj-turtle-escapes/) (article, no frames) · 📖 [turtle.md](../../knowledge-base/techniques/turtle.md)
 
 *Built 2026-11-14 from the transcript. Discuss → adjust.*
 

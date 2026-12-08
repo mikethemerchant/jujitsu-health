@@ -14,7 +14,7 @@ Six scenarios — haymaker, rear headlock, front guillotine, bear hug (arms over
 
 A transit, not a resting place. From the top it's a back-take entry — seatbelt → first hook → roll → second hook → back control, which drops you straight into Loop 4.
 
-> Full detail: turtle.md · mat-side steps: [routine.md — Z TURTLE](../routine/README.md)
+> Full detail: [turtle.md](../../knowledge-base/techniques/turtle.md) · mat-side steps: [routine.md — Z TURTLE](../routine/README.md)
 
 ---
 

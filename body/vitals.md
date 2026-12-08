@@ -292,7 +292,7 @@ Supper stays the family meal — **nothing your wife cooks differently, no separ
 
 ## See Also
 
-- `knowledge-base/gracie-diet.md` — the levers this file puts numbers on
+- [gracie-diet.md](../knowledge-base/gracie-diet.md) — the levers this file puts numbers on
 - [`daily-drills.md`](../train/drills/daily.md#pre-training-nutrition-415am-wake--530am-class) — pre/post-training nutrition, supplements
 - [`training-log.md`](../log/README.md) — the four signals still matter more than the scale
 - [`day-log.md`](day-log.md) — nightly plan-vs-actual check against the default day

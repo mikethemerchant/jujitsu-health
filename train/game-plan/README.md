@@ -91,26 +91,26 @@ Every move below exists because a step or loop needs it. Nothing extra. This is 
 
 | Move | Loop / Station | Role — why it earns its place | Detail |
 |---|---|---|---|
-| **Cross collar choke (mount)** *(no-gi: Ezekiel)* | Loop 1 · **S4 MOUNT** | **Engine.** Forces arm exposure or the turn-away. Roger's #1 move. | mount.md |
-| **Armbar (mount)** | Loop 1 · **S4 MOUNT** | Punishes the frame that defends the choke | mount.md |
-| **Back take (from mount)** | Loop 1 · **S5 BACK** | Converts the turn-away into the destination | mount.md · back-control.md |
-| **Cross collar choke (guard)** *(no-gi: guillotine)* | Loop 2 · **S1 UP** | **Engine.** Forces the posture-up that starts the cycle | guard.md |
-| **Scissor sweep** | Loop 2 · **S1 UP** | **Primary sweep.** Converts broken-posture / crushed-in into mount *(adopted 8/26)* | guard.md |
-| **Hip bump sweep** | Loop 2 · **S1 UP** | Converts posture-up into mount | guard.md |
-| **Kimura (guard)** | Loop 2 · **S1 UP** | Punishes the hand post that stopped the sweep | guard.md |
-| **Armbar (guard)** | Loop 2 · **S1 UP** | Punishes the straightened arm. Pairs with triangle. | guard.md |
-| **Triangle (guard)** | Loop 2 · **S1 UP** | Punishes one-arm-in. Pairs with armbar. | guard.md |
-| **Guillotine** | Loop 2 · **S1 UP** | Punishes head-down. **No-gi engine** from guard. | guard.md |
+| **Cross collar choke (mount)** *(no-gi: Ezekiel)* | Loop 1 · **S4 MOUNT** | **Engine.** Forces arm exposure or the turn-away. Roger's #1 move. | [mount.md](../../knowledge-base/techniques/mount.md) |
+| **Armbar (mount)** | Loop 1 · **S4 MOUNT** | Punishes the frame that defends the choke | [mount.md](../../knowledge-base/techniques/mount.md) |
+| **Back take (from mount)** | Loop 1 · **S5 BACK** | Converts the turn-away into the destination | [mount.md](../../knowledge-base/techniques/mount.md) · [back-control.md](../../knowledge-base/techniques/back-control.md) |
+| **Cross collar choke (guard)** *(no-gi: guillotine)* | Loop 2 · **S1 UP** | **Engine.** Forces the posture-up that starts the cycle | [guard.md](../../knowledge-base/techniques/guard.md) |
+| **Scissor sweep** | Loop 2 · **S1 UP** | **Primary sweep.** Converts broken-posture / crushed-in into mount *(adopted 8/26)* | [guard.md](../../knowledge-base/techniques/guard.md) |
+| **Hip bump sweep** | Loop 2 · **S1 UP** | Converts posture-up into mount | [guard.md](../../knowledge-base/techniques/guard.md) |
+| **Kimura (guard)** | Loop 2 · **S1 UP** | Punishes the hand post that stopped the sweep | [guard.md](../../knowledge-base/techniques/guard.md) |
+| **Armbar (guard)** | Loop 2 · **S1 UP** | Punishes the straightened arm. Pairs with triangle. | [guard.md](../../knowledge-base/techniques/guard.md) |
+| **Triangle (guard)** | Loop 2 · **S1 UP** | Punishes one-arm-in. Pairs with armbar. | [guard.md](../../knowledge-base/techniques/guard.md) |
+| **Guillotine** | Loop 2 · **S1 UP** | Punishes head-down. **No-gi engine** from guard. | [guard.md](../../knowledge-base/techniques/guard.md) |
 | **SLX sweep** | The Opener · **S1 UP** | The answer when they stand. Three prongs off one entry. | [routine.md](../routine/README.md) |
-| **Straight ankle lock** ⚠️ | The Opener · **S1 UP** | The leg branch off SLX. Slow, controlled, tap-early. | submissions.md |
-| **Guard pass (stack / knee slice)** | Step 2 · **S2 PASS** | Gets past the legs — lands you in side control | guard.md |
+| **Straight ankle lock** ⚠️ | The Opener · **S1 UP** | The leg branch off SLX. Slow, controlled, tap-early. | [submissions.md](../../knowledge-base/techniques/submissions.md) |
+| **Guard pass (stack / knee slice)** | Step 2 · **S2 PASS** | Gets past the legs — lands you in side control | [guard.md](../../knowledge-base/techniques/guard.md) |
 | **Kimura (side control)** | Loop 3 · **S3 SIDE** | High-% finish **and** the tool that clears the arm for mount | [side-control.md](../../knowledge-base/techniques/side-control.md) |
 | **Americana (side control)** | Loop 3 · **S3 SIDE** | Forces the turn (back) or flat (mount) | [side-control.md](../../knowledge-base/techniques/side-control.md) |
 | **Side control → mount** | Loop 3 · **S3 SIDE** | The actual goal of Loop 3 — subs are door openers | [side-control.md](../../knowledge-base/techniques/side-control.md) |
-| **RNC** | Loop 4 · **S6 RNC** | **The destination.** Highest-% submission in jiu-jitsu. | back-control.md |
-| **Armbar (from back)** | Loop 4 · **S6 RNC** | Punishes the two-on-one RNC defense; reopens the neck | back-control.md |
+| **RNC** | Loop 4 · **S6 RNC** | **The destination.** Highest-% submission in jiu-jitsu. | [back-control.md](../../knowledge-base/techniques/back-control.md) |
+| **Armbar (from back)** | Loop 4 · **S6 RNC** | Punishes the two-on-one RNC defense; reopens the neck | [back-control.md](../../knowledge-base/techniques/back-control.md) |
 
-**Positional (advance the chain)** — body lock takedown · single leg ⭐ · guard pass (stack / knee slice / torreando) · mount maintenance · back control (seatbelt + hooks) · gift wrap back take → takedowns.md · guard.md · mount.md · back-control.md
+**Positional (advance the chain)** — body lock takedown · single leg ⭐ · guard pass (stack / knee slice / torreando) · mount maintenance · back control (seatbelt + hooks) · gift wrap back take → [takedowns.md](../../knowledge-base/techniques/takedowns.md) · [guard.md](../../knowledge-base/techniques/guard.md) · [mount.md](../../knowledge-base/techniques/mount.md) · [back-control.md](../../knowledge-base/techniques/back-control.md)
 
 **Escapes (recover into the chain)** — Upa · elbow-knee · frame+shrimp · underhook+roll · chin tuck + two-on-one → [escapes.md](../../knowledge-base/techniques/escapes.md), run as [routine.md](../routine/README.md) off-ramps X/Y/Z
 

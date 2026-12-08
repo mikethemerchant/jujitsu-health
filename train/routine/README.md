@@ -70,7 +70,7 @@ OFF-RAMPS    W BACK TAKEN · X BOTTOM MOUNT · Y BOTTOM SIDE · Z TURTLE
 
 **CHECK → Posture broken and a grip set?** No → S0.3. Yes → **S1 UP**.
 
-📹 [Breaking Posture in Closed Guard](https://www.youtube.com/watch?v=ZKsfnBbBdjk) · 📹 [Closed Guard Concepts — Henry Akins](https://www.youtube.com/watch?v=SqKdrVHp4Mg) · 📖 guard.md
+📹 [Breaking Posture in Closed Guard](https://www.youtube.com/watch?v=ZKsfnBbBdjk) · 📹 [Closed Guard Concepts — Henry Akins](https://www.youtube.com/watch?v=SqKdrVHp4Mg) · 📖 [guard.md](../../knowledge-base/techniques/guard.md)
 
 ---
 
@@ -192,7 +192,7 @@ OFF-RAMPS    W BACK TAKEN · X BOTTOM MOUNT · Y BOTTOM SIDE · Z TURTLE
 >
 > **Passing and triangle defense are the same action.** *(P13: Prevention — put their objective before your own. P10: Frame — wedge with structure, don't rip with muscle.)*
 
-📹 [Stack Pass — Fabio Gurgel](https://www.youtube.com/watch?v=i29jJKrK29M) · 📹 [Knee Cut Passing: Complete Guide](https://www.youtube.com/watch?v=lOPh9K5kOcE) · 📹 [Half Guard Passing — Danaher](https://www.youtube.com/watch?v=Jz4oLDOHxLM) · 📖 guard.md
+📹 [Stack Pass — Fabio Gurgel](https://www.youtube.com/watch?v=i29jJKrK29M) · 📹 [Knee Cut Passing: Complete Guide](https://www.youtube.com/watch?v=lOPh9K5kOcE) · 📹 [Half Guard Passing — Danaher](https://www.youtube.com/watch?v=Jz4oLDOHxLM) · 📖 [guard.md](../../knowledge-base/techniques/guard.md)
 
 ---
 
@@ -253,7 +253,7 @@ OFF-RAMPS    W BACK TAKEN · X BOTTOM MOUNT · Y BOTTOM SIDE · Z TURTLE
 
 > **Don't stall here.** Mount is the on-ramp, not the destination. If the choke and armbar are both defended, they will turn — and the turn is what you actually want. → **S5 BACK**
 
-📹 [Mount Control — Roger Gracie Style](https://www.youtube.com/watch?v=5Gxj5VQj8bc) · 📹 [Perfect Mount Attack — Danaher](https://www.youtube.com/watch?v=8FbGenSia08) · 📹 [Cross Choke from Mount — Roger Gracie](https://www.youtube.com/watch?v=8wLWTw8G0c0) · 📖 mount.md · [Loop 1](../game-plan/3-establish-control.md#loop-1-mount-submission-cycle)
+📹 [Mount Control — Roger Gracie Style](https://www.youtube.com/watch?v=5Gxj5VQj8bc) · 📹 [Perfect Mount Attack — Danaher](https://www.youtube.com/watch?v=8FbGenSia08) · 📹 [Cross Choke from Mount — Roger Gracie](https://www.youtube.com/watch?v=8wLWTw8G0c0) · 📖 [mount.md](../../knowledge-base/techniques/mount.md) · [Loop 1](../game-plan/3-establish-control.md#loop-1-mount-submission-cycle)
 
 ---
 
@@ -278,7 +278,7 @@ OFF-RAMPS    W BACK TAKEN · X BOTTOM MOUNT · Y BOTTOM SIDE · Z TURTLE
 | Arm won't cross the face | Re-threaten the choke — the defense feeds the wrap | **S4 MOUNT** |
 | Rolls back flat, kills the wrap | Re-mount, re-settle | **S4 MOUNT** |
 
-📹 [Gift Wrap to Take the Back (Sitting Method)](https://www.youtube.com/watch?v=tSS_rEP6acg) · 📹 [Take the Back in BJJ 1: The Chair Sit](https://www.youtube.com/watch?v=i4TXQkbjlcQ) · 📖 mount.md
+📹 [Gift Wrap to Take the Back (Sitting Method)](https://www.youtube.com/watch?v=tSS_rEP6acg) · 📹 [Take the Back in BJJ 1: The Chair Sit](https://www.youtube.com/watch?v=i4TXQkbjlcQ) · 📖 [mount.md](../../knowledge-base/techniques/mount.md)
 
 ---
 
@@ -346,7 +346,7 @@ OFF-RAMPS    W BACK TAKEN · X BOTTOM MOUNT · Y BOTTOM SIDE · Z TURTLE
 | They abandon the back to flatten you | Ride it — you're out of the worst spot | **X BOTTOM MOUNT** / **Y BOTTOM SIDE** |
 | You end up on your knees, they're behind | Cover the neck, don't stall | **Z TURTLE** |
 
-📹 [Preventing & Escaping the RNC — Grapplearts](https://www.grapplearts.com/preventing-escaping-the-rnc/) · 📹 [Back Escape — John Danaher](https://www.youtube.com/watch?v=tu3F0O5WL64) · 📹 [Back Escape Leg Work — Lachlan Giles](https://www.youtube.com/watch?v=k-lCzVAzJpg) · 📖 back-control.md
+📹 [Preventing & Escaping the RNC — Grapplearts](https://www.grapplearts.com/preventing-escaping-the-rnc/) · 📹 [Back Escape — John Danaher](https://www.youtube.com/watch?v=tu3F0O5WL64) · 📹 [Back Escape Leg Work — Lachlan Giles](https://www.youtube.com/watch?v=k-lCzVAzJpg) · 📖 [back-control.md](../../knowledge-base/techniques/back-control.md)
 
 ## X — BOTTOM MOUNT
 
@@ -439,7 +439,7 @@ OFF-RAMPS    W BACK TAKEN · X BOTTOM MOUNT · Y BOTTOM SIDE · Z TURTLE
 
 *If their chest lands on your back and an arm goes under your neck — you're headed to **W BACK TAKEN**. Act before that.*
 
-📹 [Recovering from the Turtle — Lachlan Giles](https://www.youtube.com/watch?v=61unSJ7vu4I) · 📄 [Turtle Escape Cheat Code — Grapplearts](https://www.grapplearts.com/the-cheat-code-for-bjj-turtle-escapes/) · 📖 turtle.md
+📹 [Recovering from the Turtle — Lachlan Giles](https://www.youtube.com/watch?v=61unSJ7vu4I) · 📄 [Turtle Escape Cheat Code — Grapplearts](https://www.grapplearts.com/the-cheat-code-for-bjj-turtle-escapes/) · 📖 [turtle.md](../../knowledge-base/techniques/turtle.md)
 
 ---
 

@@ -102,7 +102,7 @@
 - [Danaher Side Control Escape](https://www.youtube.com/watch?v=cuXq-k__9lQ)
 - [3 Escapes from Side Control — Evolve MMA](https://evolve-mma.com/blog/3-escapes-from-the-side-control-in-bjj/)
 
-> Mat-side steps: [routine.md — Y BOTTOM SIDE](../routine/README.md) · full breakdowns: escapes.md
+> Mat-side steps: [routine.md — Y BOTTOM SIDE](../routine/README.md) · full breakdowns: [escapes.md](../../knowledge-base/techniques/escapes.md)
 
 ---
 
@@ -176,14 +176,14 @@
 
 Use it now. Let it evolve into the armbar as your mount game matures.
 
-> Mat-side steps: [routine.md — S4 MOUNT / S5 BACK](../routine/README.md) · full breakdown: mount.md
+> Mat-side steps: [routine.md — S4 MOUNT / S5 BACK](../routine/README.md) · full breakdown: [mount.md](../../knowledge-base/techniques/mount.md)
 
 **Overview & maintenance videos** *(move-specific clips are inline at their branches above)*:
 - [Perfect Mount Attack — John Danaher](https://www.youtube.com/watch?v=8FbGenSia08) — the whole mount attack system
 - [Henry Akins' Hidden Jiu Jitsu "Mount Attacks" System — preview](https://www.youtube.com/watch?v=m370EuuhMe4) — the Rickson-lineage mount attack overview
 - [Mount Maintenance — BJJ World](https://www.youtube.com/watch?v=T2eOEN66XII) — holding the position so the loop can run
 
-**Taking the back from mount** — Full technique breakdown (3 methods): mount.md · back-control.md
+**Taking the back from mount** — Full technique breakdown (3 methods): [mount.md](../../knowledge-base/techniques/mount.md) · [back-control.md](../../knowledge-base/techniques/back-control.md)
 
 | Method | Trigger (you're on top) | Key Principle |
 |---|---|---|
@@ -255,7 +255,7 @@ Use it now. Let it evolve into the armbar as your mount game matures.
 - [3 Ways to Escape Mount — Evolve MMA](https://evolve-mma.com/blog/3-ways-to-escape-from-the-mount-position-in-bjj/)
 - [Elbow Escape Done Correctly — BJJ Fanatics](https://bjjfanatics.com/blogs/news/shut-up-and-do-your-elbow-escape-correctly)
 
-> Mat-side steps: [routine.md — X BOTTOM MOUNT](../routine/README.md) · full breakdowns: escapes.md · mount.md
+> Mat-side steps: [routine.md — X BOTTOM MOUNT](../routine/README.md) · full breakdowns: [escapes.md](../../knowledge-base/techniques/escapes.md) · [mount.md](../../knowledge-base/techniques/mount.md)
 
 ---
 
@@ -311,7 +311,7 @@ Use it now. Let it evolve into the armbar as your mount game matures.
 
 **Principles active**: P5 Creation, P19 Isolation (isolate the neck OR the arm — they can't protect both), P8 Clock (patience — the back is yours, time is on your side)
 
-Full technique breakdown: back-control.md
+Full technique breakdown: [back-control.md](../../knowledge-base/techniques/back-control.md)
 
 #### Escape Loop C: They Have Your Back
 

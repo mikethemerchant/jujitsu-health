@@ -54,7 +54,7 @@
 
 > Mat-side steps: [routine.md — S1 UP](../routine/README.md).
 
-> ⚠️ **Leg-lock rule (non-negotiable)**: the ankle lock is applied **slowly, with control, no cranking** — and you tap early when you're on the receiving end. The danger here is to your partner's knee and ankle, not to you. Same reasoning that got tani otoshi rejected (takedowns.md — Considered and Rejected). Never reach for the leg before the X is set.
+> ⚠️ **Leg-lock rule (non-negotiable)**: the ankle lock is applied **slowly, with control, no cranking** — and you tap early when you're on the receiving end. The danger here is to your partner's knee and ankle, not to you. Same reasoning that got tani otoshi rejected ([takedowns.md](../../knowledge-base/techniques/takedowns.md) — Considered and Rejected). Never reach for the leg before the X is set.
 
 **Principles active**: P1 Connection (X-hooks wire you to their base — off-balance, don't muscle), P21 Momentum (their stand-up energy becomes your sweep/stand-up), P19 Isolation (the X pre-isolates the near leg for the ankle lock), P5 Creation (the sweep threat forces the base that opens the leg)
 
