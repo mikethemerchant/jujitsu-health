@@ -6,7 +6,7 @@
 
 **Mission**: This is home. Every escape ends here. Every recovery resets here. This is where you rest, breathe, and attack. Closed guard is NOT losing — it is a controlled, safe position from which you run your offense.
 
-> Full technical guide: guard.md
+> Full technical guide: [guard.md](../../knowledge-base/techniques/guard.md)
 
 **Videos**:
 - [Hip Bump Sweep from Closed Guard — BJJ World](https://www.youtube.com/watch?v=Z7tT7QG_vDA)

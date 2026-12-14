@@ -254,7 +254,7 @@ Death, funeral, crisis, the week that just happened.
 
 **Solo drills** (when the evening genuinely has room): shrimping ×20 · breakfalls ×10 · bridging ×10 · elbow-knee ×10/side.
 
-**CO2 tolerance** — 5 cycles, exhale holds. See `knowledge-base/breathing.md`.
+**CO2 tolerance** — 5 cycles, exhale holds. See [breathing.md](../knowledge-base/breathing.md).
 
 **Neck isometrics** — 4 directions, 10 reps.
 
@@ -285,6 +285,6 @@ Death, funeral, crisis, the week that just happened.
 
 - [`routine.md`](../train/routine/README.md) — the mat route. Same structure, same station logic
 - [`daily-drills.md`](../train/drills/daily.md) — full drill library
-- `knowledge-base/breathing.md` — CO2 tolerance, box breathing
+- [breathing.md](../knowledge-base/breathing.md) — CO2 tolerance, box breathing
 - [`cold-exposure.md`](../mind/cold-exposure.md) — the spring water tub. Sits after **D2 MOVE**, never near **D6 BED**
 - [`mindset.md`](../mind/mindset.md) — showing up when you don't want to

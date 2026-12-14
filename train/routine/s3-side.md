@@ -10,7 +10,7 @@
 
 *Built 2026-11-13 from the transcripts. Discuss → adjust.*
 
-**Settle the pin** — the side control *pin* itself (chest heavy, crossface, near knee glued, hips low) is already step-by-step with frames from the escape side: side-control.md → Escape 1. Danaher's wedges — under the back, in front of the hip, at the head — **are** the pin. Run it from the top: own the inside, don't rely on weight.
+**Settle the pin** — the side control *pin* itself (chest heavy, crossface, near knee glued, hips low) is step by step at the timestamps, from the escape side: [side-control.md → Escape 1](../../knowledge-base/techniques/side-control.md#escape-1-danahers-elbow-escape). Danaher's wedges — under the back, in front of the hip, at the head — **are** the pin. Run it from the top: own the inside, don't rely on weight.
 
 ---
 

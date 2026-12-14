@@ -109,7 +109,7 @@ Half guard is when one of their legs is trapped between both of yours (or vice v
 4. As they come onto their side, **slide a knee in**
 5. **Hook the far side** → back control
 
-The kimura steers: **Americana them backwards and twist** until they roll just enough to expose the back. Full mechanics: back-control.md — Path 5.
+The kimura steers: **Americana them backwards and twist** until they roll just enough to expose the back. Full mechanics: [back-control.md](../../knowledge-base/techniques/back-control.md#getting-there) (the kimura roll).
 
 **Warning**: Don't stay in half guard top and stall. If you sit there without the crossface and underhook, they will sweep or take your back.
 

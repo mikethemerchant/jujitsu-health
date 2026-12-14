@@ -59,8 +59,8 @@ Priority #1 in `CLAUDE.md` is *"Training & Mental Discipline — strengthen the 
 
 - **P6: Acceptance** — the cold is inevitable the second you're in. Accept it at second one and you can breathe; fight it and you burn the whole session on the first ten seconds.
 - **P10: Frame** — the calm exhale *is* the frame. Structure, not muscle.
-- **Rickson** — breath before technique, always. `knowledge-base/rickson-system.md` puts breathing at the base of the whole system; this is that work, done in harder conditions.
-- **Gas management** — see `knowledge-base/gas-management.md`. The panic breath in round three and the panic breath at the moment of entry are the same reflex.
+- **Rickson** — breath before technique, always. [rickson-system.md](../knowledge-base/rickson-system.md) puts breathing at the base of the whole system; this is that work, done in harder conditions.
+- **Gas management** — see [gas-management.md](../knowledge-base/gas-management.md). The panic breath in round three and the panic breath at the moment of entry are the same reflex.
 - **The proximity note from 2026-06-10** — Partner C already does this weekly. The guys cleaning mats are further down this road. **You are not inventing anything here; you're catching up to the room.**
 
 ---
@@ -85,7 +85,7 @@ Priority #1 in `CLAUDE.md` is *"Training & Mental Discipline — strengthen the 
 ## Related
 
 - [`daily-routine.md`](../body/the-day.md) — the day route. Cold lives after **D2 MOVE**, never near **D6 BED**
-- `knowledge-base/breathing.md` — box breathing, CO2 tolerance
-- `knowledge-base/gas-management.md` — the Wim Hof / breathwork connection
-- `knowledge-base/rickson-system.md` — breath at the base of everything
+- [breathing.md](../knowledge-base/breathing.md) — box breathing, CO2 tolerance
+- [gas-management.md](../knowledge-base/gas-management.md) — the Wim Hof / breathwork connection
+- [rickson-system.md](../knowledge-base/rickson-system.md) — breath at the base of everything
 - [`training-log.md`](../log/README.md) — session log
